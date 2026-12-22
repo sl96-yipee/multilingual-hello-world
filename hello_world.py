@@ -13,6 +13,7 @@ greetings = {
     "arabic": "مرحبا بالعالم!",
     "hindi": "नमस्ते दुनिया!",
     "thai": "สวัสดีชาวโลก!",
+    "swahili": "Hujambo, Dunia!",
 }
 
 language = input("Enter a language: ").strip().lower()

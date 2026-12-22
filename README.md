@@ -17,4 +17,4 @@ Enter a language: korean
 
 ## Supported Languages
 
-Arabic, Chinese, Dutch, English, French, German, Hindi, Italian, Japanese, Korean, Portuguese, Russian, Spanish, and Thai.
+Arabic, Chinese, Dutch, English, French, German, Hindi, Italian, Japanese, Korean, Portuguese, Russian, Spanish, Swahili, and Thai.
